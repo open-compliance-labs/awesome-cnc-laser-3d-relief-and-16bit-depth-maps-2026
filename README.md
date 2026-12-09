@@ -34,6 +34,23 @@ python3 check_heightmap_banding.py ./my-depth-map.png
 
 ---
 
+
+## Zero-Upload Browser Preflight & CAD/Laser File Converters (Verified 2026-12-09)
+
+All utilities below execute locally in browser RAM (zero server file uploads, no login wall). Primary specification publication dates are listed separately from our latest verification date (`2026-12-09`):
+
+| Format / Spec | Primary Standard (Published) | Verified | Free Local Browser Utility |
+| :--- | :--- | :--- | :--- |
+| **Full Workshop Hub (101 Tools)** | Multi-standard CNC/Laser Preflight | `2026-12-09` | [DepthCarve Free Shop Tools Hub](https://depthcarve.com/tools) |
+| **LightBurn XML (`.lbrn2` / `.lbrn`)** | [LightBurn Docs](https://docs.lightburnsoftware.com/) (`2024-01-15`) | `2026-12-09` | [LightBurn to SVG & R12 DXF](https://depthcarve.com/tools/lightburn-to-svg) |
+| **AutoCAD R12 DXF (`AC1009`)** | [Autodesk DXF Ref](https://help.autodesk.com/view/OARX/2024/ENU/?guid=GUID-235B22E0-A567-4CF6-92D3-38A2306D73F3) (`1992-06-01`) | `2026-12-09` | [DXF to SVG Converter](https://depthcarve.com/tools/dxf-to-svg-converter) · [PNG to DXF](https://depthcarve.com/tools/png-to-dxf) |
+| **xTool Creative Space (`.xcs`)** | [xTool Support](https://support.xtool.com/) (`2024-05-01`) | `2026-12-09` | [Bidirectional SVG ↔ XCS Converter](https://depthcarve.com/tools/xcs-converter) |
+| **ISO 10303-21 AP214 STEP** | [ISO 10303-21:2016](https://www.iso.org/standard/63141.html) (`2016-03-01`) | `2026-12-09` | [STL to STEP](https://depthcarve.com/tools/stl-to-step-converter) · [STL to SolidWorks (20k Fixer)](https://depthcarve.com/tools/stl-to-solidworks-converter-online) |
+| **3MF Core Spec v1.3.0 & STL** | [3MF Consortium](https://3mf.io/specification/) (`2023-06-15`) | `2026-12-09` | [3MF to STL](https://depthcarve.com/tools/3mf-to-stl-converter) · [STL 3D Print Inspector](https://depthcarve.com/tools/stl-files-for-3d-printing) · [Logo to STL](https://depthcarve.com/tools/logo-to-stl-converter) |
+| **16-Bit Grayscale PNG (`IHDR=16`)** | [W3C PNG 2nd Ed.](https://www.w3.org/TR/PNG/) (`2003-11-10`) | `2026-12-09` | [PNG Bit Depth Checker](https://depthcarve.com/png-bit-depth-checker) · [Autodesk FBX Converter](https://depthcarve.com/tools/autodesk-fbx-converter) |
+
+---
+
 ## Frequently Asked Questions (FAQ)
 
 **1. Why do my CNC wood portraits show terraced contour rings even with a 0.5 mm tapered ball nose?**  
