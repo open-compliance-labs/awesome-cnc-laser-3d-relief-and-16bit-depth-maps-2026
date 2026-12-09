@@ -1,0 +1,7 @@
+material,machine_class,tool_or_lens,z_depth_mm,passes_or_stepover,bit_depth,cleanup_note
+Brass Coin 40mm,60W MOPA Fiber + LightBurn,110mm F-Theta lens,2.5,256 3D slices (0.025mm),16-bit PNG,Run 1 high-freq cleanup pass every 15-20 layers
+Black Walnut Portrait,3-Axis CNC + Vectric Aspire,0.5mm Tapered Ball Nose,10.0,8-10% stepover,16-bit PNG / STL,Rough with 6mm endmill leaving 0.8mm allowance
+Hard Maple Sign,3-Axis CNC + Carveco Maker,1.0mm Ball Nose,12.0,9% stepover,16-bit PNG / STL,Apply 1px Gaussian micro-smooth before finishing
+Slate Coaster 100mm,30W Fiber / 20W Diode,150mm lens,1.2,96-128 3D slices,16-bit PNG,Invert grayscale when carving recessed negative relief
+Aluminum Coin Die,60W-100W MOPA Fiber,110mm F-Theta lens,1.8,200 slices (0.02mm),16-bit PNG,Cross-hatch 90 deg angle rotation per slice
+Corian Lithophane,3-Axis CNC,0.75mm Tapered Ball Nose,6.0,8% stepover,16-bit PNG / STL,Keep minimum 0.8mm back wall thickness for backlight
